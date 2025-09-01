@@ -1,0 +1,16 @@
+usar TURSO para SQLite
+-> poner el comando... en bash: 
+turso auth login --headless
+
+-> registrado ahora poner el comando:
+npm install @libsql/client dotenv
+
+crear una base de datos:
+-> turso db create name_bd
+
+usar la URL para poder usar TURSO: poner comando en bash
+-> turso db show nombre_bd
+  > copiar URL
+
+para hacer la conexion con la BD creada, necesitamos generar un token
+-> turso db tokens create glorious-monster-badoon
